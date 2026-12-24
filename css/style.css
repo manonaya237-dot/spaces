@@ -774,7 +774,6 @@ body{
     background-color: #343a2c;
     opacity: 0.6;
     border-radius: 20px;
-    z-index:0;
 }
 .team-item:hover:after{
     width: 100%;
@@ -797,9 +796,7 @@ body{
 .team-item:hover .team-info p{
     color: #eae3d5;
 }
-.team-item * {
-    z-index: 1;
-}
+
 /* Specialists */
 .Specialists-img{
     width: 90%;
